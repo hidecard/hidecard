@@ -41,9 +41,11 @@ My work sits at the intersection of **product thinking, engineering and teaching
 
 | Source | Rank | Metric | Snapshot |
 | --- | ---: | --- | --- |
-| [committers.top worldwide](https://committers.top/worldwide) | **Outside top 256 / Not listed** | Worldwide commits | 18 Oct 2026 |
+| [Worldwide commits](https://committers.top/worldwide) | **Not listed / outside top 256** | Public commits | 7 Nov 2026 |
+| [Worldwide contributions](https://committers.top/worldwide_public) | **Not listed / outside top 256** | Public contributions | 7 Nov 2026 |
+| [Worldwide all](https://committers.top/worldwide_private) | **Not listed / outside top 256** | Public + private contributions | 7 Nov 2026 |
 
-> `committers.top/worldwide` publishes the 256 most active worldwide users. Arkar Yan is currently ranked in the Myanmar list, but is not listed in that worldwide top-256 commit table. This is a commit rank, not a stars or followers rank.
+> These are committers.top shortlist results, not an absolute rank among every GitHub account. The site first filters to users with at least 171 followers, keeps 1,000 users, then publishes the top 256 by the selected contribution metric. `hidecard` is listed in the Myanmar rankings but does not appear in any of the three worldwide top-256 lists in this snapshot.
 
 [![Committers.top Myanmar badge](https://user-badge.committers.top/myanmar/hidecard.svg)](https://user-badge.committers.top/myanmar/hidecard)
 [![Worldwide commit rank](https://img.shields.io/badge/Worldwide%20commit%20rank-outside%20top%20256-64748b?style=flat-square&logo=github&logoColor=white)](https://committers.top/worldwide)
