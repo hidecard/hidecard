@@ -35,7 +35,18 @@ My work sits at the intersection of **product thinking, engineering and teaching
 | [committers.top public](https://committers.top/myanmar_public) | **#18** | Myanmar public contributions | 18 Oct 2026 |
 | [gayanvoice/top-github-users](https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/myanmar.md) | **#15** | Myanmar public contributions | 5 Oct 2026 |
 
+### Worldwide GitHub ranking
+
+| Source | Rank | Metric | Snapshot |
+| --- | ---: | --- | --- |
+| [GitRanks](https://gitranks.com/profile/hidecard) | **#723,102 / 1,722,762** | Stars on own repositories | 25 Oct 2026 |
+| [GitRanks](https://gitranks.com/profile/hidecard) | **#1,478,219 / 2,584,016** | Followers | 25 Oct 2026 |
+| [GitRanks](https://gitranks.com/profile/hidecard) | **N/A** | Contributor rank | 25 Oct 2026 |
+
+> Global ranks use different metrics. The numbers above are shown with their metric and total population instead of presenting one misleading combined score.
+
 [![Committers.top Myanmar badge](https://user-badge.committers.top/myanmar/hidecard.svg)](https://user-badge.committers.top/myanmar/hidecard)
+[![Global stars rank](https://img.shields.io/badge/Global%20stars%20rank-%23723%2C102-2563eb?style=flat-square&logo=github&logoColor=white)](https://gitranks.com/profile/hidecard)
 
 ## Selected work
 
@@ -65,25 +76,50 @@ My work sits at the intersection of **product thinking, engineering and teaching
 
 ## Technical toolkit
 
-### Languages and frameworks
+### Languages
 
-`JavaScript` `TypeScript` `PHP` `Python` `C#` `Rust` `Dart` `Java` `ZAP` `SQL`
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,php,python,cs,rust,dart,java,html,css" alt="JavaScript, TypeScript, PHP, Python, C#, Rust, Dart, Java, HTML and CSS" />
+</p>
 
-`Next.js` `React` `Vue` `Node.js` `Express` `Laravel` `Inertia.js` `Flutter` `Tailwind CSS` `Bootstrap`
+<p align="center">
+  <img src="https://img.shields.io/badge/ZAP-111827?style=for-the-badge&logoColor=white" alt="ZAP language" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white" alt="SQL" />
+</p>
+
+### Frameworks and runtime
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,vue,nodejs,express,laravel,tailwind,bootstrap,flutter" alt="Next.js, React, Vue, Node.js, Express, Laravel, Tailwind CSS, Bootstrap and Flutter" />
+</p>
 
 ### Data, cloud and delivery
 
-`MongoDB` `MySQL` `SQLite` `Turso LibSQL` `Supabase` `Firebase` `Prisma` `Drizzle ORM`
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,supabase,firebase,prisma,aws,vercel,cloudflare,docker,githubactions,linux" alt="MongoDB, MySQL, SQLite, Supabase, Firebase, Prisma, AWS, Vercel, Cloudflare, Docker, GitHub Actions and Linux" />
+</p>
 
-`Linux` `AWS` `Vercel` `Hostinger` `Cloudflare Workers` `Docker` `GitHub Actions` `pnpm` `npm`
+<p align="center">
+  <img src="https://img.shields.io/badge/Turso%20LibSQL-4F46E5?style=for-the-badge&logoColor=white" alt="Turso LibSQL" />
+  <img src="https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge&logoColor=white" alt="Hostinger" />
+  <img src="https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logoColor=white" alt="pnpm" />
+  <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm" />
+</p>
 
-### Security and systems
+### Security, systems and mobile
 
-`Wasmtime` `WebAssembly` `Burp Suite` `Nmap` `Proxychains` `UFW` `Wireshark` `CCNA` `Network Engineering`
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=android,java,linux" alt="Android, Java and Linux" />
+</p>
 
-### Mobile and hardware
-
-`Flutter` `Native Android` `NFC / APDU ISO 7816` `POS Integration` `Push Notifications`
+<p align="center">
+  <img src="https://img.shields.io/badge/Wasmtime-654FF0?style=for-the-badge&logoColor=white" alt="Wasmtime" />
+  <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=webassembly&logoColor=white" alt="WebAssembly" />
+  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logoColor=white" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/Nmap-2D2D2D?style=for-the-badge&logoColor=white" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/NFC%20%2F%20APDU-0F766E?style=for-the-badge&logoColor=white" alt="NFC and APDU ISO 7816" />
+</p>
 
 ## Experience
 
