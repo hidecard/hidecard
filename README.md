@@ -11,6 +11,8 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Arkar_Yan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arkar-yan-6128a0291/)
 [![Telegram](https://img.shields.io/badge/Telegram-@hidecard1-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/hidecard1)
 
+<img src="https://komarev.com/ghpvc/?username=hidecard&color=2563eb&style=for-the-badge&label=PROFILE+VISITORS" alt="Profile visitors" />
+
 </div>
 
 ## About
@@ -35,18 +37,16 @@ My work sits at the intersection of **product thinking, engineering and teaching
 | [committers.top public](https://committers.top/myanmar_public) | **#18** | Myanmar public contributions | 18 Oct 2026 |
 | [gayanvoice/top-github-users](https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/myanmar.md) | **#15** | Myanmar public contributions | 5 Oct 2026 |
 
-### Worldwide GitHub ranking
+### Worldwide GitHub commit ranking
 
 | Source | Rank | Metric | Snapshot |
 | --- | ---: | --- | --- |
-| [GitRanks](https://gitranks.com/profile/hidecard) | **#723,102 / 1,722,762** | Stars on own repositories | 25 Oct 2026 |
-| [GitRanks](https://gitranks.com/profile/hidecard) | **#1,478,219 / 2,584,016** | Followers | 25 Oct 2026 |
-| [GitRanks](https://gitranks.com/profile/hidecard) | **N/A** | Contributor rank | 25 Oct 2026 |
+| [committers.top worldwide](https://committers.top/worldwide) | **Outside top 256 / Not listed** | Worldwide commits | 18 Oct 2026 |
 
-> Global ranks use different metrics. The numbers above are shown with their metric and total population instead of presenting one misleading combined score.
+> `committers.top/worldwide` publishes the 256 most active worldwide users. Arkar Yan is currently ranked in the Myanmar list, but is not listed in that worldwide top-256 commit table. This is a commit rank, not a stars or followers rank.
 
 [![Committers.top Myanmar badge](https://user-badge.committers.top/myanmar/hidecard.svg)](https://user-badge.committers.top/myanmar/hidecard)
-[![Global stars rank](https://img.shields.io/badge/Global%20stars%20rank-%23723%2C102-2563eb?style=flat-square&logo=github&logoColor=white)](https://gitranks.com/profile/hidecard)
+[![Worldwide commit rank](https://img.shields.io/badge/Worldwide%20commit%20rank-outside%20top%20256-64748b?style=flat-square&logo=github&logoColor=white)](https://committers.top/worldwide)
 
 ## Selected work
 
