@@ -39,6 +39,7 @@ My work sits at the intersection of **product thinking, engineering and teaching
 | **[AtuThin](https://www.atuthin.com/)** | Free Burmese self-study platform — programming, GED, Grade 12, languages and more, step by step with no skipped steps | **396 courses · 40,105 lessons** live |
 | **[Zepa](https://github.com/hidecard/zepa)** | A simple, AI-native programming language with a Rust compiler, VM and toolchain — B4-certified as Zap v2.11.19, renamed **Zepa** in Dec 2026. [Docs](https://zepalang-dev.github.io/zepa-docs/) · [VS Code](https://marketplace.visualstudio.com/items?itemName=ArkarYan.zaplang-support) | `.zp` · [ZepaLang-Dev](https://github.com/ZepaLang-Dev) |
 | **[Database Engineering Studio](https://github.com/hidecard/db-quick-browser)** | Design, query, compare and engineer databases — Go + Wails desktop app with keyring passwords and a 3-layer read-only guard. [Website & demo](https://hidecard.github.io/db-quick-browser/) | **v1.1.2** |
+| **[YBS AI](https://play.google.com/store/apps/details?id=net.arkaryan.ybs_ai)** | Yangon bus route guidance with offline support, NFC card reading, BFS routing and Burmese voice alerts. [Route data](https://github.com/hidecard/yangon-ybs-guide) · [App source](https://github.com/hidecard/YBS-AI-App) | **Live on Play Store** |
 | **[Codexa Scanner](https://github.com/hidecard/codexa-scanner)** | Security scanner with an English/Myanmar playbook linked to AtuThin lessons — Go + Wails | **v1.5.0** |
 | **[Mm Speech](https://github.com/hidecard/mm-speech)** | Offline Burmese dictate, transcribe with subtitles, speak, Zawgyi/Unicode convert and PDF reader — Flutter + Rust, on-device models | **v1.2.0** |
 | **[Mm Cut](https://github.com/hidecard/mm-cut)** | Free cross-platform video editor with on-device auto captions, AI background removal and Burmese AI voice — no API, no watermark | **v0.3.2** |
@@ -53,7 +54,6 @@ My work sits at the intersection of **product thinking, engineering and teaching
 
 ## Products & applications
 
-- **[YBS AI](https://play.google.com/store/apps/details?id=net.arkaryan.ybs_ai)** — Yangon bus route guidance with offline support, NFC card reading, BFS routing and Burmese voice alerts. [Route data](https://github.com/hidecard/yangon-ybs-guide) · [App source](https://github.com/hidecard/YBS-AI-App)
 - **[Easy Zay](https://easyzaymm.com/)** — SaaS e-commerce marketplace (Laravel/Inertia + Flutter) with custom product attributes, POS integration and peer-to-peer chat. [Source](https://github.com/hidecard/marketplace-app)
 - **[Codexa_MM](https://github.com/hidecard/Codexa_MM)** — Laravel 13 + Inertia React LMS and solutions platform.
 - **[MM Career AI](https://mm-career-ai.vercel.app/)** — Career guidance with skill assessment, job matching and learning roadmaps. [Source](https://github.com/hidecard/mm-career-ai) · [Case study](https://arkaryan.net/projects/mm-career-ai/)
