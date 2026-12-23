@@ -39,7 +39,7 @@ Free Burmese self-study platform: programming, GED, Grade 12, languages and more
 A simple, AI-native programming language (`.zp`) with a Rust compiler, VM and toolchain. B4-certified as Zap v2.11.19, renamed **Zepa** in Dec 2026.
 
 - **Type:** Language + toolchain · **Stack:** Rust
-- **Status:** Open source · **Links:** [Source](https://github.com/hidecard/zepa) · [Docs](https://zepalang-dev.github.io/zepa-docs/) · [VS Code](https://marketplace.visualstudio.com/items?itemName=ArkarYan.zaplang-support) · [ZepaLang-Dev](https://github.com/ZepaLang-Dev)
+- **Status:** Open source · **Links:** [Source](https://github.com/hidecard/zepa) · [Docs](https://github.com/ZepaLang-Dev/zepa-docs) · [VS Code](https://marketplace.visualstudio.com/items?itemName=ArkarYan.zaplang-support) · [ZepaLang-Dev](https://github.com/ZepaLang-Dev)
 
 ### [Database Engineering Studio](https://github.com/hidecard/db-quick-browser) — developer tool
 
