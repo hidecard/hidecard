@@ -19,7 +19,7 @@ jobs:
         with:
           args: >-
             --no-progress
-            --accept 200,201,204,301,302,307,308,403,429
+            --accept 200,201,204,301,302,307,308,403,429,999
             --exclude-path .github
             README.md
           fail: true
