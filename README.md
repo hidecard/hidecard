@@ -2,126 +2,170 @@
 
 # Arkar Yan
 
-### I build Burmese-first developer tools, AI products, and practical learning platforms.
+### Full-Stack & AI Product Engineer · Yangon, Myanmar
 
-Full-Stack & AI Product Engineer · Yangon, Myanmar · Building since 2014
-
-မြန်မာဘာသာအသုံးပြုသူများအတွက် အသုံးဝင်သော Web, Mobile, AI နှင့် Developer Tools များကို တည်ဆောက်နေပါတယ်။
+*I build useful web, mobile and AI products with clarity — for Myanmar first, and for everyone.*
 
 [![Website](https://img.shields.io/badge/arkaryan.net-111827?style=for-the-badge&logo=google-chrome&logoColor=white)](https://arkaryan.net/)
 [![AtuThin](https://img.shields.io/badge/AtuThin-atuthin.com-2563eb?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.atuthin.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-hidecard-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hidecard)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Arkar_Yan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arkar-yan-6128a0291/)
 [![Telegram](https://img.shields.io/badge/Telegram-@hidecard1-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/hidecard1)
-[![Email](https://img.shields.io/badge/Email-info@arkaryan.net-0f766e?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@arkaryan.net)
+
+<img src="https://komarev.com/ghpvc/?username=hidecard&color=2563eb&style=for-the-badge&label=PROFILE+VISITORS" alt="Profile visitors" />
 
 </div>
 
-## Impact
+| AtuThin lessons live | Flagship products | Platforms shipped | Building since |
+| :---: | :---: | :---: | :---: |
+| **396 courses · 40,105 lessons** | **15+** | **Android · Windows · macOS · Linux · Web** | **2014** |
 
-- **396 courses · 40,105 lessons** published free in Burmese on [AtuThin](https://www.atuthin.com/)
-- **15+ products shipped** across Android, Windows, macOS, Linux and the web
-- A programming language, on-device AI tools and consumer apps — free and offline-first where possible
-- Programming instructor and product engineer since **2014**
+## About
 
-> Profile last updated: December 2026. Numbers above are as of that date; live counts are on the linked sites.
+I’m **Arkar Yan**, a product engineer and programming instructor based in Yangon. Since 2014, I have been turning practical ideas into dependable software across the web, mobile, AI, developer tooling and cybersecurity.
 
-## Featured projects
+My work sits at the intersection of **product thinking, engineering and teaching**. I care about clear interfaces, strong technical foundations and products that solve a real problem — free and on-device where possible, with no API key standing between a user and the tool.
 
-### [AtuThin](https://www.atuthin.com/) — main product
+- Founder & Creator of **[AtuThin](https://www.atuthin.com/)** — free self-study courses in Burmese
+- Creator of the **[Zepa](https://github.com/hidecard/zepa)** programming language (`.zp`)
+- Programming Instructor & Project Manager at **YHA Computer Training Center**
+- Founder & CEO of **k Square** · Cybersecurity Consultant at **Myanmar Cyber Ghost**
+- Languages: **Burmese** (native) and **English**
 
-Free Burmese self-study platform: programming, GED, Grade 12, languages and more, step by step with no skipped steps.
+## Flagship work
 
-- **Type:** Web learning platform · **Stack:** React, Vite, Firebase
-- **Status:** Live · **Links:** [Website](https://www.atuthin.com/) · [Facebook](https://www.facebook.com/share/1EhMnwZQdj/)
+| Project | What it is | Latest |
+| --- | --- | --- |
+| **[AtuThin](https://www.atuthin.com/)** | Free Burmese self-study platform — programming, GED, Grade 12, languages and more, step by step with no skipped steps | **396 courses · 40,105 lessons** live |
+| **[Zepa](https://github.com/hidecard/zepa)** | A simple, AI-native programming language with a Rust compiler, VM and toolchain — B4-certified as Zap v2.11.19, renamed **Zepa** in Dec 2026. [Docs](https://github.com/ZepaLang-Dev/zepa-docs) · [VS Code](https://marketplace.visualstudio.com/items?itemName=ArkarYan.zaplang-support) | `.zp` · [ZepaLang-Dev](https://github.com/ZepaLang-Dev) |
+| **[Database Engineering Studio](https://github.com/hidecard/db-quick-browser)** | Design, query, compare and engineer databases — Go + Wails desktop app with keyring passwords and a 3-layer read-only guard. [Website & demo](https://hidecard.github.io/db-quick-browser/) | **v1.1.2** |
+| **[YBS AI](https://play.google.com/store/apps/details?id=net.arkaryan.ybs_ai)** | Yangon bus route guidance with offline support, NFC card reading, BFS routing and Burmese voice alerts. [Route data](https://github.com/hidecard/yangon-ybs-guide) · [App source](https://github.com/hidecard/YBS-AI-App) | **Live on Play Store** |
+| **[Codexa Scanner](https://github.com/hidecard/codexa-scanner)** | Security scanner with an English/Myanmar playbook linked to AtuThin lessons — Go + Wails | **v1.5.0** |
+| **[Mm Speech](https://github.com/hidecard/mm-speech)** | Offline Burmese dictate, transcribe with subtitles, speak, Zawgyi/Unicode convert and PDF reader — Flutter + Rust, on-device models | **v1.2.0** |
+| **[Mm Cut](https://github.com/hidecard/mm-cut)** | Free cross-platform video editor with on-device auto captions, AI background removal and Burmese AI voice — no API, no watermark | **v0.3.2** |
+| **[Mm AI Train Engine](https://github.com/hidecard/mm-ai-train-engine)** | My own AI training engine built from scratch in pure Rust — trains MLP, Transformer, CNN and llama-shaped models, exports GGUF | **v1.2.0** |
 
-### [Zepa](https://github.com/hidecard/zepa) — programming language
+## Developer tools & open source
 
-A simple, AI-native programming language (`.zp`) with a Rust compiler, VM and toolchain. B4-certified as Zap v2.11.19, renamed **Zepa** in Dec 2026.
+- **[CortexEnv](https://github.com/hidecard/CortexEnv)** — A secure execution sandbox for AI-generated code using Wasmtime, WebAssembly isolation and resource limits.
+- **[OneKit JS](https://github.com/hidecard/onekit-js)** — A lightweight JavaScript framework for DOM, animation, reactive state and routing. [npm](https://www.npmjs.com/package/onekit-js)
+- **[Zap Ai Tool](https://github.com/hidecard/Zap-Ai-Tool)** — Local-first coding assistant (Electron + React) with GGUF/llama.cpp models and approve-gated git actions.
+- **[ZepaLang for VS Code](https://marketplace.visualstudio.com/items?itemName=ArkarYan.zaplang-support)** — Syntax highlighting, snippets, LSP diagnostics, completion, hover, formatting and run/check commands for `.zp`.
 
-- **Type:** Language + toolchain · **Stack:** Rust
-- **Status:** Open source · **Links:** [Source](https://github.com/hidecard/zepa) · [Docs](https://github.com/ZepaLang-Dev/zepa-docs) · [VS Code](https://marketplace.visualstudio.com/items?itemName=ArkarYan.zaplang-support) · [ZepaLang-Dev](https://github.com/ZepaLang-Dev)
+## Products & applications
 
-### [Database Engineering Studio](https://github.com/hidecard/db-quick-browser) — developer tool
+- **[Easy Zay](https://easyzaymm.com/)** — SaaS e-commerce marketplace (Laravel/Inertia + Flutter) with custom product attributes, POS integration and peer-to-peer chat. [Source](https://github.com/hidecard/marketplace-app)
+- **[Codexa_MM](https://github.com/hidecard/Codexa_MM)** — Laravel 13 + Inertia React LMS and solutions platform.
+- **[MM Career AI](https://mm-career-ai.vercel.app/)** — Career guidance with skill assessment, job matching and learning roadmaps. [Source](https://github.com/hidecard/mm-career-ai) · [Case study](https://arkaryan.net/projects/mm-career-ai/)
+- **[WeCare](https://wecare.spacetikapp.com/)** — A charitable platform for supporting underprivileged street elders in Myanmar with transparent financial tracking. [Source](https://github.com/hidecard/WeCare_MM)
+- **[MM Match](https://t.me/mmcupid_bot)** — A Telegram dating bot built for a reliable and playful user experience. [Source](https://github.com/hidecard/mm-match)
+- **[Security Labs](https://github.com/hidecard/CyberSec-Lab)** — Practical cybersecurity learning labs and curated resources.
+- **[CSS-Labs Playground](https://css-labs.vercel.app/)** — An interactive Flexbox and Grid learning playground with live preview and code generation.
 
-Design, query, compare and engineer databases, with keyring passwords and a 3-layer read-only guard.
+## What I do
 
-- **Type:** Desktop app · **Stack:** Go, Wails, React, TypeScript
-- **Status:** Open source · **Links:** [Source](https://github.com/hidecard/db-quick-browser) · [Website & demo](https://hidecard.github.io/db-quick-browser/) · [Releases](https://github.com/hidecard/db-quick-browser/releases)
+- **Product engineering** — Discovery, design, build and launch for complete web and mobile products.
+- **Web and mobile apps** — Responsive React/Laravel products, Flutter apps and native Android applications.
+- **AI and automation** — On-device models, AI assistants, secure code execution and practical workflow automation.
+- **Teaching and mentoring** — Full-stack development, mobile development, code reviews, debugging and cybersecurity fundamentals.
 
-### [YBS AI](https://play.google.com/store/apps/details?id=net.arkaryan.ybs_ai) — consumer mobile app
+## Technical toolkit
 
-Yangon bus route guidance with offline support, NFC card reading, BFS routing and Burmese voice alerts.
-
-- **Type:** Android app · **Stack:** Flutter, offline routing
-- **Status:** Live on Play Store · **Links:** [Play Store](https://play.google.com/store/apps/details?id=net.arkaryan.ybs_ai) · [Route data](https://github.com/hidecard/yangon-ybs-guide) · [App source](https://github.com/hidecard/YBS-AI-App)
-
-### [Mm Speech](https://github.com/hidecard/mm-speech) — Burmese AI tool
-
-Offline Burmese dictate, transcribe with subtitles, speak, Zawgyi/Unicode convert and PDF reader — on-device models, no API key.
-
-- **Type:** Cross-platform app · **Stack:** Flutter, Rust, ONNX
-- **Status:** Open source · **Links:** [Source](https://github.com/hidecard/mm-speech) · [Releases](https://github.com/hidecard/mm-speech/releases)
-
-## Currently building
-
-- The **Zepa** language, compiler and developer tooling
-- **Burmese speech and language technology** that runs fully on-device
-- **AtuThin** lesson quality — depth, examples and checkpoints across every course
-- Offline-first AI applications for Myanmar users
-
-## Open-source highlights
-
-| Project | What it is |
-| --- | --- |
-| [Codexa Scanner](https://github.com/hidecard/codexa-scanner) | Security scanner with an English/Myanmar playbook (Go + Wails) |
-| [Mm Cut](https://github.com/hidecard/mm-cut) | Free video editor with on-device auto captions, AI background removal and Burmese AI voice |
-| [Mm AI Train Engine](https://github.com/hidecard/mm-ai-train-engine) | My own AI training engine from scratch in pure Rust, with GGUF export |
-| [CortexEnv](https://github.com/hidecard/CortexEnv) | Secure Wasmtime/WebAssembly sandbox for AI-generated code |
-| [OneKit JS](https://github.com/hidecard/onekit-js) | Lightweight JavaScript framework — [npm](https://www.npmjs.com/package/onekit-js) |
-| [Zap Ai Tool](https://github.com/hidecard/Zap-Ai-Tool) | Local-first coding assistant with GGUF/llama.cpp models |
-
-I welcome bug reports, documentation improvements, translations and practical contributions to these projects.
-
-**Other products:** [Easy Zay](https://easyzaymm.com/) marketplace · [Codexa_MM](https://github.com/hidecard/Codexa_MM) LMS · [MM Career AI](https://mm-career-ai.vercel.app/) · [WeCare](https://wecare.spacetikapp.com/) · [MM Match](https://t.me/mmcupid_bot) · [Security Labs](https://github.com/hidecard/CyberSec-Lab) · [CSS-Labs](https://css-labs.vercel.app/)
-
-## Skills
-
-- **Primary:** Rust · TypeScript · PHP · Dart · Go
-- **Frameworks:** Laravel · React · Flutter · Next.js
-- **Current focus:** On-device AI · Developer tools · Burmese language technology
+### Languages
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,go,ts,php,dart,flutter,react,laravel,nextjs,python,mysql,docker" alt="Rust, Go, TypeScript, PHP, Dart, Flutter, React, Laravel, Next.js, Python, MySQL and Docker" />
+  <img src="https://skillicons.dev/icons?i=js,ts,php,python,cs,rust,go,dart,java,html,css" alt="JavaScript, TypeScript, PHP, Python, C#, Rust, Go, Dart, Java, HTML and CSS" />
 </p>
 
-## Teaching & community
+<p align="center">
+  <img src="https://img.shields.io/badge/Zepa%20(.zp)-111827?style=for-the-badge&logoColor=white" alt="Zepa language" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white" alt="SQL" />
+</p>
 
-- Founder & Creator of **AtuThin** (2026–Present) and **YBS AI** (2025–Present)
-- Programming Instructor & Project Manager at **YHA Computer Training Center** (2024–Present)
-- Founder & CEO of **k Square** · Cybersecurity Consultant at **Myanmar Cyber Ghost**
-- Myanmar GitHub ranking: **#17** commits · **#18** public contributions ([committers.top](https://committers.top/myanmar), Oct 2026 snapshot)
+### Frameworks and runtime
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,vue,nodejs,express,laravel,tailwind,bootstrap,flutter" alt="Next.js, React, Vue, Node.js, Express, Laravel, Tailwind CSS, Bootstrap and Flutter" />
+</p>
+
+### Data, cloud and delivery
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,supabase,firebase,prisma,aws,vercel,cloudflare,docker,githubactions,linux" alt="MongoDB, MySQL, SQLite, Supabase, Firebase, Prisma, AWS, Vercel, Cloudflare, Docker, GitHub Actions and Linux" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Turso%20LibSQL-4F46E5?style=for-the-badge&logoColor=white" alt="Turso LibSQL" />
+  <img src="https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge&logoColor=white" alt="Hostinger" />
+  <img src="https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logoColor=white" alt="pnpm" />
+  <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm" />
+</p>
+
+### Security, systems and mobile
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=android,java,linux" alt="Android, Java and Linux" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Wasmtime-654FF0?style=for-the-badge&logoColor=white" alt="Wasmtime" />
+  <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=webassembly&logoColor=white" alt="WebAssembly" />
+  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logoColor=white" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/Nmap-2D2D2D?style=for-the-badge&logoColor=white" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/NFC%20%2F%20APDU-0F766E?style=for-the-badge&logoColor=white" alt="NFC and APDU ISO 7816" />
+</p>
+
+## Myanmar GitHub ranking
+
+[![Committers.top Myanmar badge](https://user-badge.committers.top/myanmar/hidecard.svg)](https://user-badge.committers.top/myanmar/hidecard)
+
+| Source | Rank | Metric | Snapshot |
+| --- | ---: | --- | --- |
+| [committers.top](https://committers.top/myanmar) | **#17** | Myanmar commits | 18 Oct 2026 |
+| [committers.top public](https://committers.top/myanmar_public) | **#18** | Myanmar public contributions | 18 Oct 2026 |
+| [gayanvoice/top-github-users](https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/myanmar.md) | **#15** | Myanmar public contributions | 5 Oct 2026 |
+
+> Rankings are snapshots from the linked public sources and may change as the sources update.
+
+## Experience
+
+| Period | Role | Organisation |
+| --- | --- | --- |
+| 2026 — Present | Founder & Creator | AtuThin |
+| 2025 — Present | Founder & Creator | YBS AI |
+| 2024 — Present | Programming Instructor & Project Manager | YHA Computer Training Center |
+| 2020 — Present | Cybersecurity Consultant | Myanmar Cyber Ghost |
+| 2019 — Present | Founder & CEO | k Square |
+| 2022 — 2024 | Founder | Power Agriculture Myanmar |
+| 2014 — Present | Independent Software Developer | Freelance |
+
+## GitHub activity
 
 <p align="center">
   <a href="https://github.com/hidecard"><img src="https://github-readme-stats.vercel.app/api?username=hidecard&show_icons=true&hide_border=true&theme=transparent&title_color=2563eb&icon_color=2563eb&text_color=475569" alt="Arkar Yan's GitHub stats" /></a>
   <a href="https://github.com/hidecard"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hidecard&layout=compact&hide_border=true&theme=transparent&title_color=2563eb&text_color=475569" alt="Top languages" /></a>
 </p>
 
-## Contact
+<p align="center">
+  <a href="https://github.com/hidecard"><img src="https://streak-stats.demolab.com/?user=hidecard&hide_border=true&theme=transparent&ring=2563eb&fire=f97316&currStreakLabel=2563eb" alt="GitHub contribution streak" /></a>
+</p>
 
-For collaboration, teaching, consulting or product work:
+## Let’s build something useful
 
-- Website: [arkaryan.net](https://arkaryan.net/) · Learn free: [atuthin.com](https://www.atuthin.com/)
+Have an idea, a product to ship or a system that needs a clearer technical direction?
+
 - Email: [info@arkaryan.net](mailto:info@arkaryan.net)
+- Website: [arkaryan.net](https://arkaryan.net/) · Learn free: [atuthin.com](https://www.atuthin.com/)
+- GitHub: [github.com/hidecard](https://github.com/hidecard)
 - LinkedIn: [linkedin.com/in/arkar-yan-6128a0291](https://www.linkedin.com/in/arkar-yan-6128a0291/)
 - Telegram: [@hidecard1](https://t.me/hidecard1)
-- Location: Yangon, Myanmar · Languages: Burmese (native), English
+- Location: Yangon, Myanmar
 
 ---
 
 <div align="center">
 
 **Built with clarity. Shipped with purpose.**
-
-*Profile last updated: December 2026*
 
 </div>
