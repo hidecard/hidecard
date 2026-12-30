@@ -18,7 +18,7 @@
 
 | AtuThin lessons live | Flagship products | Platforms shipped | Building since |
 | :---: | :---: | :---: | :---: |
-| **396 courses · 40,133 lessons** | **15+** | **Android · Windows · macOS · Linux · Web** | **2014** |
+| **396 courses · 40,133 lessons** | **17** | **Android · Windows · macOS · Linux · Web** | **2014** |
 
 ## About
 
@@ -44,13 +44,21 @@ My work sits at the intersection of **product thinking, engineering and teaching
 | **[Mm Speech](https://github.com/hidecard/mm-speech)** | Offline Burmese dictate, transcribe with subtitles, speak, Zawgyi/Unicode convert and PDF reader — Flutter + Rust, on-device models | **v1.2.1** |
 | **[Mm Cut](https://github.com/hidecard/mm-cut)** | Free cross-platform video editor with on-device auto captions, AI background removal and Burmese AI voice — no API, no watermark | **v0.8.0** |
 | **[Mm AI Train Engine](https://github.com/hidecard/mm-ai-train-engine)** | My own AI training engine built from scratch in pure Rust — trains MLP, Transformer, CNN and llama-shaped models, exports GGUF | **v2.1.0** |
+| **[Mm Shop](https://github.com/hidecard/mm-shop)** | Offline lifetime POS for Myanmar small shops — Android, Windows and macOS, fully offline | **v1.5.1** |
+| **[Mm Exam](https://github.com/hidecard/mm-exam)** | Offline GED + Grade 12 mock exam app with Burmese explanations — Android, Windows and macOS, no account needed | **v1.6.0** |
+| **[Mm Lang](https://github.com/hidecard/mm-lang-exam)** | Offline Korea/Japan/English/China language practice (EPS-TOPIK, JLPT/JFT, IELTS/TOEIC/DET-style, HSK) with Burmese explanations and 4,053 lessons | **v0.5.0** |
+| **[Mm Code](https://github.com/hidecard/mm-code)** | Offline coding playground for Myanmar learners — Python, JavaScript, HTML/CSS and SQL with Burmese exercises and error explanations | **v1.5.0** |
+| **[Mm Kids](https://github.com/hidecard/mm-kids-code)** | Offline block coding for Myanmar kids (7–12) — snap blocks, run them on a stage, learn step by step in Burmese | **v1.2.0** |
+| **[Mm NayNan](https://github.com/hidecard/mm-naynan)** | Myanmar astrology — birth weekday horoscope, Mahabote, numerology, compatibility, zodiac, tarot and dream dictionary. [Live](https://mm-naynan.vercel.app) | **v1.7** |
+| **[Mm Freefall](https://github.com/hidecard/mm-freefall)** | Talk, it clicks — voice + screen agent for macOS, Windows and Android (Flutter, Go, Rust and Zepa), dry-run first with a safety gate | **v0.2.0** |
+| **[ShotVerdict](https://github.com/hidecard/shotverdict)** | Visual QA for AI-built apps — phone/desktop × light/dark checks for overflow, clipping, contrast and overlap, with annotated screenshot evidence. [Docs](https://hidecard.github.io/shotverdict/) · [npm](https://www.npmjs.com/package/shotverdict) | **v0.3.0** |
+| **[Zepa Skills + MCP](https://github.com/ZepaLang-Dev/zepa-skills)** | Agent Skills + MCP server for Zepa — teach Claude Code, Codex and Cursor real Zepa, verified by the compiler. [Docs](https://zepalang-dev.github.io/Zepa-Docs/) | **v0.2.0** |
 
 ## Developer tools & open source
 
 - **[CortexEnv](https://github.com/hidecard/CortexEnv)** — A secure execution sandbox for AI-generated code using Wasmtime, WebAssembly isolation and resource limits. Phase 30 complete.
-- **[OneKit JS](https://github.com/hidecard/onekit-js)** — A lightweight JavaScript framework for DOM, animation, reactive state and routing, 530 tests passing. [npm](https://www.npmjs.com/package/onekit-js)
+- **[OneKit JS](https://github.com/hidecard/onekit-js)** — A lightweight JavaScript framework for DOM, animation, reactive state and routing, 530 tests passing. [npm 3.1.19](https://www.npmjs.com/package/onekit-js) (3.2.1 in repo)
 - **[Zap Ai Tool](https://github.com/hidecard/Zap-Ai-Tool)** — Local-first coding assistant (Electron + React) with GGUF/llama.cpp models and approve-gated git actions. **v0.4.0**
-- **OneKit JS** — A lightweight JavaScript framework for DOM, animation, reactive state and routing, 530 tests passing. **npm 3.1.19** (3.2.1 in repo). npm
 - **[ZepaLang for VS Code](https://marketplace.visualstudio.com/items?itemName=ArkarYan.zaplang-support)** — Syntax highlighting, snippets, LSP diagnostics, completion, hover, formatting and run/check commands for `.zp`. Marketplace **v0.3.0** (v0.3.1 in repo).
 ## Products & applications
 
