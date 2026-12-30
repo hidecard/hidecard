@@ -120,14 +120,6 @@ My work sits at the intersection of **product thinking, engineering and teaching
 
 [![Committers.top Myanmar badge](https://user-badge.committers.top/myanmar/hidecard.svg)](https://user-badge.committers.top/myanmar/hidecard)
 
-| Source | Rank | Metric | Snapshot |
-| --- | ---: | --- | --- |
-| [committers.top](https://committers.top/myanmar) | **#17** | Myanmar commits | 18 Oct 2026 |
-| [committers.top public](https://committers.top/myanmar_public) | **#18** | Myanmar public contributions | 18 Oct 2026 |
-| [gayanvoice/top-github-users](https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/myanmar.md) | **#15** | Myanmar public contributions | 5 Oct 2026 |
-
-> Rankings are snapshots from the linked public sources and may change as the sources update.
-
 ## Experience
 
 | Period | Role | Organisation |
