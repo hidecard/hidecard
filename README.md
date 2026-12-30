@@ -118,7 +118,11 @@ My work sits at the intersection of **product thinking, engineering and teaching
 
 ## Myanmar GitHub ranking
 
-[![Committers.top Myanmar badge](https://user-badge.committers.top/myanmar/hidecard.svg)](https://user-badge.committers.top/myanmar/hidecard)
+<p align="center">
+  <a href="https://user-badge.committers.top/myanmar/hidecard"><img src="https://user-badge.committers.top/myanmar/hidecard.svg" alt="committers.top rank — Myanmar #4 (public commits)" width="360"></a>
+  <br>
+  <sub>Public commits · committers.top</sub>
+</p>
 
 ## Experience
 
